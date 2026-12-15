@@ -1,0 +1,8 @@
+# AtmosLink — recuperación FF64 y diagnóstico de custodia remota
+15/12/2026, hora de Lima.
+
+FF64: tras autenticación autorizada por titular, conexión Controlador–SJ01 verificada. Timer existente ejecutó satisfactoriamente a las 14:18:57 (2329 recibidos, 3 nuevos) y 14:24:04 (2329 recibidos, 0 nuevos). A las 14:28:57 origen y copia central coincidían en 2329 registros y última observación 14:17:23. En comprobación posterior origen 2331, copia 2329, 2 claves nuevas pendientes, 0 claves solo en copia, 0 conflictos de referencias hash entre 2329 comunes. No se recalcularon hashes de tramas. Dictamen: recuperación de transporte acreditada, pendiente vigilancia normal del desfase de timer.
+
+Drive: estado persistente del proceso de recuperación registra verificación del ZIP 15/12 09:08:22 en destino principal por coincidencia de tamaño (382094560 bytes), no por hash. Destino UNC falla HTTP 403 storageQuotaExceeded; evidencia concreta del bloqueo actual, distinta del rateLimitExceeded anterior. Archivo conservado localmente. No eliminar archivos ni cambiar cuotas, cuentas, servicios o políticas de custodia. Proponer revisión de cuota institucional por titular/administrador y conciliación posterior mediante verificación de checksum remoto. No relanzar respaldo. Legion conserva copia acreditada 15/12 03:03:22.
+
+Continúa campaña longitudinal sin modificación de producción ni campañas independientes. Pendientes: cuota institucional, custodia del ZIP posterior en Legion, ensayos físicos CU01/SJ01, continuidad temperatura/RH y certificación integral. Evidencias locales: ff64_timer_followup.txt, ff64_keys_drive_followup.txt, drive_service_followup.txt, drive_recovery_logic.txt, drive_state_ff64_final.txt. No publicar salidas crudas ni credenciales.
